@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+.DS_Store
+node_modules/
+# Data is generated, but user might want to keep the final JSON. 
+# Usually we ignore large data, but movies.json is small (<1MB for 1000 items).
+# We will ignore it to keep the repo clean as ingest.py generates it.
+data/movies.json
