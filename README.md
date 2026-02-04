@@ -3,19 +3,19 @@
 A high-performance Movie Recommendation Engine powered by **Endee Vector Database** and **Sentence Transformers**. 
 Unlike traditional keyword search, CineMatch AI understands the *semantics* of your query. You can search for "movies about time travel paradoxes" or "sad story in space" and get accurate results.
 
-## 🚀 Features
+## Features
 - **Semantic Search**: Powered by `all-MiniLM-L6-v2` embeddings.
 - **Real-Time Vector DB**: Uses Endee (C++) for blazing fast similarity search.
 - **Rich Dataset**: Ingests `TMDB 5000 Movies` with Plots, Ratings, and Genres.
 - **Modern UI**: Clean, dark-mode web interface with live search and similarity scores.
 
-## 🛠️ Prerequisites
+## Prerequisites
 - **Python 3.8+**
 - **Endee Vector Database** (Must be running locally)
   - This project communicates with Endee via REST API.
   - [Endee Repository & Setup Instructions](https://github.com/endee-org/endee)
 
-## 📦 Installation
+## Installation
 
 1. **Clone the repository**
    ```bash
@@ -28,7 +28,7 @@ Unlike traditional keyword search, CineMatch AI understands the *semantics* of y
    pip install -r requirements.txt
    ```
 
-## ⚡ Quick Start
+## Quick Start
 
 ### 1. Start Endee Server
 Ensure your Endee instance is running on `http://localhost:8080`.
@@ -48,9 +48,9 @@ uvicorn backend.main:app --reload
 
 ### 4. Explore
 Open your browser to:
-👉 **http://localhost:8000**
+**http://localhost:8000**
 
-## 📂 Project Structure
+## Project Structure
 ```
 .
 ├── backend/
@@ -65,7 +65,8 @@ Open your browser to:
 └── requirements.txt     # Python Dependencies
 ```
 
-## 🔧 implementation Details
+## implementation Details
 - **Embedding Model**: `sentence-transformers/all-MiniLM-L6-v2` (384 Dimensions).
 - **Backend Framework**: FastAPI (High performance async Python).
 - **Frontend**: Vanilla JS + HTML5 (No build step required).
+
